@@ -24,7 +24,8 @@
     "ws@8": "8.21.0",
     "@remix-run/router": "1.23.2",
     "body-parser": "1.20.9",
-    "node-forge": "1.4.1"
+    "node-forge": "1.4.1",
+    "domutils": "4.1.0"
   },
   "scripts": {
     "start": "react-scripts start",
